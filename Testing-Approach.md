@@ -10,3 +10,5 @@
         - JaCoCo: test coverage reports - we are aiming for 80% coverage  
         - SonarQube: analyzes code to report non-conformance to best practices
 * In my experience, automated testing stops nasty problems before they have a chance to be hidden or propagate - an absolute must for a web-based system.
+
+## Back to Kevin
