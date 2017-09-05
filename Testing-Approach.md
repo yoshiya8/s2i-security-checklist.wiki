@@ -1,5 +1,5 @@
 ## Automated testing (Josh)
-* We don't want our website to make the news...
+* We don't want our website to make the news... except as an example of a stunning success!
 * Automated testing drastically reduces the occurrence of bugs and the cost of maintenance over the life of a system.
 * Our CI/CD pipeline performs continuous testing:  
         COMMIT -> BUILD -> ***TEST*** -> QUALITY CHECK -> DEPLOY
