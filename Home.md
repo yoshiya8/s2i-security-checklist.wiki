@@ -4,6 +4,7 @@
 * HTTP external access blocked?
 * Turn on authentication and new hardened password for enterprise components (i.e. PostGRES, MongoDB, etc..)
 and Did we block external HTTP access
+![Monkey](https://en.wikipedia.org/wiki/Japanese_macaque#/media/File:Snow_Monkeys,_Nagano,_Japan.JPG)
 ## Pipeline security
 * GITHUB repo
 * Nexus repo
